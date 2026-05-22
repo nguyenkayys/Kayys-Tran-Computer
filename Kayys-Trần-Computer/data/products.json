@@ -1,0 +1,177 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "PC Gaming Storm RGB",
+            "price": 18990000,
+            "category": "pc",
+            "imgIcon": "images/products/2023-17-overview-3-a-mobile.webp",
+            "desc": "CPU mạnh mẽ xử lý gaming và đa nhiệm tốt,Hệ thống đèn RGB nổi bật, case kính cường lực,Tản nhiệt tốt, dễ nâng cấp linh kiện về sau",
+            "inStock": true
+        },
+
+        {
+            "id": 2,
+            "name": "Laptop ASUS TUF F15",
+            "price": 22990000,
+            "category": "laptop",
+            "imgIcon": "images/products/z4202691801033_dd3d8ac7016b82c9d46c860ecc6fab4f.jpg",
+            "desc": "Laptop gaming hiệu năng mạnh mẽ dành cho học tập và giải trí,i7-12700H, RTX 3050, 16GB RAM, 512GB SSD,Màn hình 15.6 inch FHD tần số quét 144Hz hiển thị sắc nét, Phù hợp gaming, đồ họa, lập trình và đa nhiệm nặng ",
+            "inStock": true
+        },
+
+        {
+            "id": 3,
+            "name": "Màn hình Gaming 165Hz",
+            "price": 4990000,
+            "category": "phukien",
+            "imgIcon": "images/products/man-hinh-gaming-galax-vivance-32q-32-ips-2k-165hz-g-sync-1ms-1.jpg",
+            "desc": "Màn hình gaming tần số quét 165Hz cho chuyển động siêu mượt, Thời gian phản hồi nhanh 1ms giảm bóng mờ khi chơi game FPS, Hỗ trợ công nghệ FreeSync/G-Sync chống xé hình hiệu quả, Tấm nền IPS hoặc VA hiển thị màu sắc sắc nét, góc nhìn rộng,",
+            "inStock": true
+        },
+
+        {
+            "id": 4,
+            "name": "Bàn phím cơ RGB",
+            "price": 1250000,
+            "category": "phukien",
+            "imgIcon": "images/products/IMG_20240522_103256-copy-2-800x800.jpg",
+            "desc": "Switch đỏ, full key, RGB xuyên sáng,Kết nối USB ổn định, tương thích tốt với PC và laptop,Hỗ trợ anti-ghosting giúp thao tác chính xác khi chơi game",
+            "inStock": true
+        },
+
+        {
+            "id": 5,
+            "name": "Chuột Logitech G502",
+            "price": 1450000,
+            "category": "phukien",
+            "imgIcon": "images/products/chuot-logitech-g-pro-x-superlight-wireless-phong-vu-kinh-bac.png2-min.jpg",
+            "desc": "Hero 25K, 11 nút lập trình, Hỗ trợ DPI lên đến 25.600 phù hợp nhiều thể loại game, Tích hợp đèn LIGHTSYNC RGB tùy chỉnh nhiều hiệu ứng",
+            "inStock": true
+        },
+
+        {
+            "id": 6,
+            "name": "PC Văn phòng Pro",
+            "price": 11990000,
+            "category": "pc",
+            "imgIcon": "images/products/pc-van-phong-01.jpg",
+            "desc": "i5-12400, 16GB RAM, SSD 512GB, Win11, Thiết kế gọn gàng, hoạt động êm ái và tiết kiệm điện, Hỗ trợ đầy đủ cổng kết nối USB, HDMI, LAN tiện lợi",
+            "inStock": true
+        },
+
+        {
+            "id": 7,
+            "name": "Laptop Dell XPS 13",
+            "price": 32990000,
+            "category": "laptop",
+            "imgIcon": "images/products/dell-xps-2.jpg",
+            "desc": "OLED 3.5K, Ultra 7, 16GB, 1TB SSD, Laptop cao cấp thiết kế siêu mỏng nhẹ sang trọng và hiện đại,Màn hình 13.4 inch InfinityEdge viền siêu mỏng hiển thị sắc nét",
+            "inStock": true
+        },
+
+        {
+            "id": 8,
+            "name": "Tai nghe HyperX",
+            "price": 1890000,
+            "category": "phukien",
+            "imgIcon": "images/products/3885-kingston-hyperx-cloud-ii-1.jpg",
+            "desc": "7.1 vòng, chống ồn, đệm tai êm, Tai nghe gaming chất lượng cao với âm thanh sống động và chi tiết",
+            "inStock": true
+        },
+
+        {
+            "id": 9,
+            "name": "PC Gaming Extreme",
+            "price": 45990000,
+            "category": "pc",
+            "imgIcon": "images/products/1744332196449.jpg",
+            "desc": "i9-13900K, RTX 4070 Ti, 32GB DDR5, Bộ PC gaming hiệu năng cao dành cho game thủ và streamer chuyên nghiệp, Hệ thống tản nhiệt RGB hiện đại giữ nhiệt độ ổn định khi hoạt động nặng",
+            "inStock": false
+        },
+
+        {
+            "id": 10,
+            "name": "Laptop MacBook Air M2",
+            "price": 28990000,
+            "category": "laptop",
+            "imgIcon": "images/products/1-1736525169569974233760.webp",
+            "desc": "M2, 8GB, 256GB, Retina, siêu mỏng, Laptop cao cấp siêu mỏng nhẹ với thiết kế sang trọng và hiện đại, ",
+            "inStock": true
+        },
+
+        {
+            "id": 11,
+            "name": "RAM Kingston Fury 16GB DDR4",
+            "price": 1890000,
+            "category": "phukien",
+            "imgIcon": "images/products/ddr4-16g-6.jpg",
+            "desc": "16GB (1x16GB) DDR4 3200MHz, RGB, khe cắm Desktop, Chuẩn DDR4 tốc độ cao giúp tăng hiệu suất hệ thống, Hỗ trợ XMP tự động ép xung ổn định và dễ dàng",
+            "inStock": true
+        },
+
+        {
+            "id": 12,
+            "name": "RAM Corsair Vengeance 32GB DDR5",
+            "price": 3490000,
+            "category": "phukien",
+            "imgIcon": "images/products/corsairvengeancersrgb32gb-4.jpg",
+            "desc": "32GB (2x16GB) DDR5 5600MHz, Tốc độ bus cao giúp tăng hiệu suất hệ thống và giảm độ trễ, Hỗ trợ Intel XMP và AMD EXPO ép xung ổn định dễ dàng",
+            "inStock": true
+        },
+
+        {
+            "id": 13,
+            "name": "RAM G.Skill Trident Z 8GB DDR4",
+            "price": 890000,
+            "category": "phukien",
+            "imgIcon": "images/products/61l4EStxhnL._SL1274_.jpg",
+            "desc": "8GB DDR4 3200MHz, RGB xịn, Hỗ trợ Intel XMP giúp ép xung dễ dàng và ổn định",
+            "inStock": true
+        },
+
+        {
+            "id": 14,
+            "name": "RAM Laptop Samsung 8GB DDR4",
+            "price": 750000,
+            "category": "phukien",
+            "imgIcon": "images/products/id-11134201-23020-bq7lyinoaunv0f.jpg",
+            "desc": "8GB DDR4 2666MHz, dành cho laptop nâng cấp, Hoạt động ổn định, độ bền cao đến từ thương hiệu Samsung ",
+            "inStock": true
+        },
+
+        {
+            "id": 15,
+            "name": "Ổ cứng SSD Samsung 990 PRO 2TB M.2 NVMe PCIe Gen 4.0 x4",
+            "price": 10900000,
+            "category": "phukien",
+            "imgIcon": "images/products/7941-o-cung-ssd-samsung-990-pro-2tb-m2-gen-4-2.jpg",
+            "desc": "là dòng ổ cứng thể rắn với kỳ vọng mang đến hiệu năng, tốc độ và khả năng tự quản lý, hoạt động cực tốt, Tốc độ đọc lên đến 7.450MB/s và ghi lên đến 6.900MB/s",
+            "inStock": true
+        },
+
+        {
+            "id": 16,
+            "name": "ổ cứng KingDian",
+            "price": 390000,
+            "category": "phukien",
+            "imgIcon": "images/products/c67180a34ba023a4a9fe2c428697c7b7.jpg",
+            "desc": "là dòng ổ cứng thể rắn bảo hành 36 tháng, Thiết kế nhỏ gọn, tương thích PC và laptop phổ biến hiện nay, Phù hợp nâng cấp máy tính văn phòng, gaming và học tập",
+            "inStock": true
+        },
+
+        {
+            "id": 17,
+            "name": "Siêu máy tính",
+            "price": 389000000,
+            "category": "pc",
+            "imgIcon": "images/products/1506_dan-pc-gaming.jpg",
+            "desc": "Hệ thống máy tính hiệu năng cực cao dành cho gaming và xử lý chuyên nghiệp, Ryzen 9 9950X3D + RTX 5090 Card đồ họa RTX cao cấp hỗ trợ gaming 4K, AI và dựng đồ họa nặng, 64GB RAM DDR5 DUAL dual channel, 2TB SSD, mà hình gaming 32 inch 4K 300Hz, bàn phím cơ RGB, chuột gaming, tai nghe 7.1, Hệ thống tản nhiệt nước cao cấp và RGB hiện đại hoạt động ổn định,",
+            "inStock": true
+        }
+
+        
+    ]
+}
+        
+    

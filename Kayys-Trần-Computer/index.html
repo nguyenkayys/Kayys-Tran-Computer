@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Kayys Trần Computer - Chuyên PC & Laptop Chính Hãng</title>
+    
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="icon" type="image/png" href="https://via.placeholder.com/32x32?text=K">
+</head>
+<body>
+
+<header class="header">
+    <div class="top-bar">
+    <div class="logo">
+        <h1> Kayys Trần Computer <span> Gaming & PC </span></h1>
+    </div>
+    <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Tìm kiếm PC, Laptop, linh kiện...">
+        <button id="searchBtn"><i class="fas fa-search"></i></button>
+    </div>
+    <div class="user-icon" id="userIcon">
+        <i class="fas fa-user"></i> 
+        <span id="userNameDisplay">Tài khoản</span>
+    </div>
+    <div class="cart-icon" id="cartIcon">
+        <i class="fas fa-shopping-cart"></i> Giỏ hàng <span id="cartTotalCount" class="cart-count">0</span>
+    </div>
+    <div class="logout-btn" id="logoutBtn" style="display:none;">
+        <i class="fas fa-sign-out-alt"></i> Đăng xuất
+    </div>
+     <div class="history-btn" id="historyBtn" style="display:none;">
+     <i class="fas fa-history"></i> Lịch sử
+    </div>
+</div>
+    
+    <div class="nav-links">
+        <a href="#" data-category="all" class="active nav-cat">Tất cả</a>
+        <a href="#" data-category="pc">PC Gaming</a>
+        <a href="#" data-category="laptop">Laptop</a>
+        <a href="#" data-category="phukien">Phụ kiện & Màn hình</a>
+        <a href="#" data-category="pc">Khuyến mãi hot</a>
+    </div>
+</header>
+
+<div class="container">
+    <div class="hero">
+        <div class="hero-text">
+            <h2>Build PC chất - Giá rẻ bất ngờ</h2>
+            <p>Kayys Trần Computer Tự tin đồng hành cùng game thủ & dân văn phòng. Cam kết chính hãng 100%.</p>
+            <button class="hero-btn" id="heroExploreBtn">⚡ Khám phá ngay</button>
+        </div>
+        <div class="hero-icon">🖥️🎮</div>
+    </div>
+
+    <div class="filters" id="filterGroup">
+        <button data-filter="all" class="filter-btn active">Tất cả sản phẩm</button>
+        <button data-filter="pc" class="filter-btn">PC Gaming</button>
+        <button data-filter="laptop" class="filter-btn">Laptop</button>
+        <button data-filter="phukien" class="filter-btn">Phụ kiện</button>
+    </div>
+
+    <div class="products-grid" id="productsContainer">
+        <div class="loading">Đang tải sản phẩm...</div>
+    </div>
+</div>
+
+<div class="footer">
+    <p> 2026 Kayys Trần Computer - Địa chỉ: Trường Đại Học Công Nghệ Sài Gòn, TP.HCM | Hotline: 123456789</p>
+    <p class="social-icons">
+        <i class="fab fa-facebook"></i> 
+        <i class="fab fa-instagram"></i> 
+        <i class="fab fa-tiktok"></i> 
+        Kayys Trần Tech
+    </p>
+</div>
+
+<!-- Cart Modal Sidebar -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+        <span>🛒 Giỏ hàng của bạn</span>
+        <span id="closeCart" class="close-cart">&times;</span>
+    </div>
+    <div class="cart-items" id="cartItemsList">
+        <div class="empty-cart">Giỏ hàng trống</div>
+    </div>
+    <div class="cart-total" id="cartTotalPrice">Tổng: 0đ</div>
+    <button class="checkout-btn" id="checkoutBtn">Thanh toán ngay</button>
+</div>
+
+<!-- Popup chi tiết sản phẩm -->
+<div id="productPopup" class="product-popup">
+    <div class="popup-content">
+        <span class="close-popup-btn" id="closePopupBtn">&times;</span>
+        <div class="popup-body" id="popupBody">
+            <!-- Nội dung chi tiết sản phẩm sẽ được JS chèn vào -->
+        </div>
+    </div>
+</div>
+
+<!-- SIÊU HIỆU ỨNG CHÀO MỪNG -->
+<div id="superEffect" class="super-effect">
+    
+    <!-- 🐉 CON RỒNG SỐ 1 (BÊN TRÁI) -->
+    <div class="dragon dragon-left">
+        <img src="images/products/OIP.webp" alt="Rồng vàng" class="dragon-img">
+        <div class="fire fire-left">🔥</div>
+    </div>
+    
+    <!-- 🐉 CON RỒNG SỐ 2 (BÊN PHẢI) -->
+    <div class="dragon dragon-right">
+        <img src="images/products/R.jpg" alt="Rồng xanh" class="dragon-img">
+        <div class="fire fire-right">🔥</div>
+    </div>
+    
+    <div class="effect-container">
+        <div class="glitch-text" data-text="WELCOME TO">WELCOME TO</div>
+        <div class="neon-text">KAYYS TRẦN</div>
+        <div class="laser-text">COMPUTER</div>
+        <div class="sub-text">⚡ GAMING · PC · LAPTOP · LINH KIỆN ⚡</div>
+        <button class="enter-btn" id="enterBtn">🔥 ENTER THE GAME 🔥</button>
+    </div>
+    <canvas id="fireworkCanvas"></canvas>
+</div>
+
+<!-- Popup Đăng nhập / Đăng ký -->
+<div id="loginPopup" class="login-popup">
+    <div class="login-container">
+        <span class="close-login" id="closeLoginBtn">&times;</span>
+        <div class="login-tabs">
+            <button class="tab-btn active" data-tab="login">Đăng nhập</button>
+            <button class="tab-btn" data-tab="register">Đăng ký</button>
+        </div>
+        
+        <!-- Form Đăng nhập -->
+        <div id="loginForm" class="login-form active">
+            <h3>Chào mừng trở lại!</h3>
+            <input type="text" id="loginUsername" placeholder="Tên đăng nhập">
+            <input type="password" id="loginPassword" placeholder="Mật khẩu">
+            <button id="doLoginBtn">Đăng nhập</button>
+            <p class="form-note">Demo: user / 123456</p>
+        </div>
+        
+        <!-- Form Đăng ký -->
+        <div id="registerForm" class="login-form">
+            <h3>Tạo tài khoản mới</h3>
+            <input type="text" id="regFullname" placeholder="Họ tên">
+            <input type="text" id="regUsername" placeholder="Tên đăng nhập">
+            <input type="password" id="regPassword" placeholder="Mật khẩu">
+            <input type="password" id="regConfirmPassword" placeholder="Xác nhận mật khẩu">
+            <button id="doRegisterBtn">Đăng ký</button>
+        </div>
+    </div>
+</div>
+
+<!-- Popup nhập địa chỉ giao hàng -->
+<div id="addressPopup" class="address-popup">
+    <div class="address-container">
+        <span class="close-address" id="closeAddressBtn">&times;</span>
+        <h3>📦 Thông tin giao hàng</h3>
+        <div class="address-form">
+            <input type="text" id="fullName" placeholder="Họ và tên người nhận">
+            <input type="tel" id="phoneNumber" placeholder="Số điện thoại">
+            <input type="text" id="address" placeholder="Địa chỉ cụ thể (số nhà, đường, phường/xã)">
+            <input type="text" id="city" placeholder="Thành phố / Quận / Huyện">
+            <textarea id="note" rows="2" placeholder="Ghi chú (nếu có)"></textarea>
+            <div class="address-actions">
+                <button id="confirmAddressBtn">Xác nhận đặt hàng</button>
+                <button id="cancelAddressBtn">Hủy</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Popup lịch sử mua hàng -->
+<div id="historyPopup" class="history-popup">
+    <div class="history-container">
+        <span class="close-history" id="closeHistoryBtn">&times;</span>
+        <h3><i class="fas fa-history"></i> Lịch sử mua hàng</h3>
+        <div id="historyList" class="history-list">
+            <p class="empty-history">📭 Chưa có đơn hàng nào. Hãy mua sắm ngay!</p>
+        </div>
+    </div>
+</div>
+
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
